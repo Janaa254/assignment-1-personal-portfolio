@@ -1,0 +1,151 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: whitesmoke;
+    color:rgb(35, 35, 105); 
+    font-family: Arial;
+}
+
+.header {
+            background-color: rgb(35, 35, 105);
+            color: gray;
+            text-align: center;
+            padding: 40px 20px ;
+            border-radius: 0 20px;
+        }
+.header h1{
+     margin: 0;
+    font-size: 36px;
+        }
+ .header p {
+    margin: 10px 0 25px 0;
+    font-size: 18px;
+        }
+ .header nav{
+    display: inline-block;
+    background-color: gray;
+    color: whitesmoke;
+    border-radius: 20px;
+    padding: 10px 20px;
+    margin: 5px;
+        }
+
+.nav a{
+    text-decoration: none;
+    border-radius: 30px;
+    padding: 12px 25px;
+    color:whitesmoke;
+    background-color: gray;
+}
+
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+.about{
+    padding: 50px;
+    background-color: whitesmoke;
+    color: gray;
+}
+.about strong{
+    color:rgb(35, 35, 105); 
+}
+.about h2{
+    color:rgb(35, 35, 105); 
+}
+.about img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+.btn{
+    display: inline-block;
+    background-color: gray;
+    color: whitesmoke;
+    
+    text-decoration: none;
+    border-radius: 10px;
+    padding: 15px 30px;
+
+
+}
+style{
+    color: rgb(35, 35, 105);
+}
+
+.skills{
+    
+    padding: 20px;
+    margin:20px;
+    border-radius: 10px;
+
+    background-color: whitesmoke;
+    
+    
+}
+.skill{
+    background-color:whitesmoke;
+    padding: 15px;
+    width:18%;
+    border-radius: 8px;
+    display: inline-block;
+    border-left: rgb(35, 35, 105) solid;
+    color: gray;
+}
+
+.skill h3{
+   color: rgb(35, 35, 105); ;
+
+}
+.skill p{
+    font-size: 14px;
+    color: gray;
+}
+
+.job{
+    
+    padding: 50px;
+    border-left: rgb(35, 35, 105) solid;
+
+    background-color: whitesmoke;
+    color: gray;
+}
+.job img{
+
+    
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+
+}
+
+.contact{
+
+    
+            background-color: rgb(35, 35, 105);
+            color: whitesmoke;
+            
+            padding: 40px 20px ;
+            border-radius: 0 20px;
+        
+}
+
+.cotact p{
+    
+    margin: 10px 0 25px 0;
+    font-size: 18px;
+}
+
+.contact a{
+    
+    text-decoration: none;
+    border-radius: 30px;
+    padding: 12px 25px;
+    color:whitesmoke;
+}
+.footer{
+    background-color: rgb(15, 15, 48);;
+    text-align: center;
+}
